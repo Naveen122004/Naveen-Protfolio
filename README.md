@@ -1,3 +1,4 @@
+URL https://enchanting-sunshine-2bda3d.netlify.app/
 # Developer Portfolio
 
 A modern, single-page developer portfolio built with **TypeScript** and a lightweight frontend stack. This site showcases my projects, skills, and experience in web development and software engineering.
